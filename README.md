@@ -1,6 +1,8 @@
-# 10 — Gut Health & Sleep Optimization Protocols
+# Gut Health & Sleep Protocols
 
-> One product repo in the [AI Knowledge Products India](https://github.com/techdeveloper-org/AI-Ebooks-India) portfolio.
+Evidence-cited gut health and sleep protocols, written for readers tired of rewritten Healthline articles.
+
+## Status
 
 | | |
 |---|---|
@@ -10,21 +12,41 @@
 | **Price** | $7.99–$9.99 Kindle + audiobook companion |
 | **Status** | **Do not build.** Documented so the reasoning is on record |
 
-## What this repo contains
+## The problem
+
+Evidence-cited gut health and sleep protocols, written for readers tired of rewritten Healthline articles.
+
+The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
+
+## What we are building
+
+Nothing until a clinical reviewer is attached. The liability is the highest in the portfolio.
+
+## Repo layout
 
 | Path | Purpose |
 |---|---|
-| [`PLAYBOOK.md`](PLAYBOOK.md) | Full product playbook: problem, buyer, AI solution, scope, economics, moat, go-to-market, risks, validation gates, build plan |
-| `research/` | Source corpus, competitor notes, interview transcripts, search-volume data |
+| [`PLAYBOOK.md`](PLAYBOOK.md) | Full product playbook and validation gates |
+| `research/` | Source corpus, competitor notes, interviews, search data |
 | `drafts/` | Manuscript and chapter drafts |
 | `assets/` | Covers, sales copy, screenshots, pricing sheets |
 
 ## Next action
 
-Do not build until the Phase-0 demand gate in the playbook is closed. Restart validation before writing anything.
+Skipped. Health claims, wrong author, and low AI production leverage.
+
+## Evidence legend
+
+- **[S]** sourced — named primary or reputable secondary source
+- **[D]** directional — vendor blog, aggregator, forum signal
+- **[A]** assumption — our own planning figure
 
 ## Working rules
 
 1. Every checkable claim gets a source line and a checked-on date.
 2. No production starts until the demand gate passes: 100+ emails in 14 days from a free artefact, organic only.
 3. Do not ship a title without a direct-sale companion.
+
+## License
+
+All rights reserved. This is a business playbook, not an open-source release.

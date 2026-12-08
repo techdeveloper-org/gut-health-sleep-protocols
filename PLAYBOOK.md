@@ -9,7 +9,7 @@
 | **Price** | $7.99–$9.99 Kindle + audiobook companion |
 | **Status** | **Do not build.** Documented so the reasoning is on record |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -84,7 +84,7 @@ Cost with all five in place: **₹1,00,000+ plus a substantial revenue share [A]
 
 ## 4. The transferable lesson
 
-This entry establishes the portfolio's hard boundary, and it is the reason the [selection rubric](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#4-selection-rubric--how-the-ranking-was-built) carries an accuracy-and-liability dimension at all:
+This entry establishes the portfolio's hard boundary, and it is the reason the [selection rubric](README.md carries an accuracy-and-liability dimension at all:
 
 > **Demand strength never overrides the liability gate. If a reader can be physically harmed by a wrong sentence, and the author is not qualified to write that sentence, the demand is irrelevant.**
 
@@ -104,4 +104,4 @@ Same interest, no liability, and it plays to an actual strength.
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [12 — Menopause Guide](12-menopause-life-phase-guide.md) · [09 — Gen Z Finance](09-genz-personal-finance.md)*
+*Related: [Playbook README](README.md · [12 — Menopause Guide](12-menopause-life-phase-guide.md) · [09 — Gen Z Finance](09-genz-personal-finance.md)*
