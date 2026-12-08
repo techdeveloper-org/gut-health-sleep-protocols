@@ -14,7 +14,7 @@ Evidence-cited gut health and sleep protocols, written for readers tired of rewr
 
 ## The problem
 
-Evidence-cited gut health and sleep protocols, written for readers tired of rewritten Healthline articles.
+Health content is abundant, low-trust and high-liability. Readers can detect a rewrite instantly, and a wrong protocol is a health claim, not a typo.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
